@@ -91,7 +91,6 @@ Write access was tested with `amartin`: a file was created and read in `IT_Share
 - Remote asset inventory and macOS administration were tested in the lab, but the documentation has not yet been updated to reflect these tests.
 - DNS case: sign-in with the wrong DNS server was not tested.
 - Domain join case: diagnostic command output was not captured while the fault was active.
-- No reverse lookup zone was configured. `nslookup` showed `Server: UnKnown` and timeouts; the cause was not investigated.
 -The remaining tickets (T3 and T4) will be completed, and the project documentation will be updated accordingly. I also plan to expand the lab by tackling more complex real-world IT issues, covering a wider range of problems employees may encounter, and developing smart, efficient, and practical solutions that minimize downtime and support business operations.
 
 ## Documentation
