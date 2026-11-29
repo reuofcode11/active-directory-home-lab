@@ -1,0 +1,6 @@
+flowchart LR
+    subgraph LAB["VirtualBox internal network: labnet (192.168.10.0/24)"]
+        PC["CLIENT01<br/>Windows Server 2022 member server<br/>DHCP lease 192.168.10.100"]
+        DC["DC01<br/>Windows Server 2022<br/>AD DS + DNS + DHCP<br/>192.168.10.10"]
+        PC <-->|"DNS, DHCP, domain services, Group Policy, SMB"| DC
+    end
