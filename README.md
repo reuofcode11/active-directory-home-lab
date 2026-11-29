@@ -4,7 +4,7 @@ A small, simulated organization built to practise identity and access management
 
 **Status:** built and tested on 27–29 November 2026. Items that were only partly tested are listed under [Limitations](#limitations).
 
-**How this was built:** I built and tested this lab on my own virtual machines with step-by-step guidance from AI assistants, including Claude. The PowerShell scripts and documentation were drafted and revised with AI assistance; I ran the scripts in my lab.
+**How this was built:** I independently built and tested this lab in my own virtual environment, collaborating with AI assistants to brainstorm, design, and write the PowerShell scripts. The scripts and documentation were developed and refined through this collaboration, while I personally executed the scripts, tested their functionality, and documented the results.
 
 ## Skills practised
 
