@@ -91,7 +91,29 @@ Write access was tested with `amartin`: a file was created and read in `IT_Share
 - Remote asset inventory and macOS administration were tested in the lab, but the documentation has not yet been updated to reflect these tests.
 - DNS case: sign-in with the wrong DNS server was not tested.
 - Domain join case: diagnostic command output was not captured while the fault was active.
+  
 -The remaining tickets (T3 and T4) will be completed, and the project documentation will be updated accordingly. I also plan to expand the lab by tackling more complex real-world IT issues, covering a wider range of problems employees may encounter, and developing smart, efficient, and practical solutions that minimize downtime and support business operations.
+
+## Future Improvements
+
+Planned next phases. None of these are implemented yet.
+
+### AI-Powered IT Support Assistant
+
+Connect my RAG system to the lab's technical documentation to help technicians resolve support tickets.
+
+1. **Retrieve:** Index the lab documentation and troubleshooting guides, and return relevant procedures with source citations.
+2. **Evaluate:** Measure retrieval accuracy on test questions based on verified lab scenarios, and document failures.
+3. **Assist:** Add ticket classification and step-by-step recommendations, clearly separating lab-tested solutions from unverified suggestions. A technician reviews every recommendation before applying it.
+4. **Improve:** Add reviewed, resolved cases to the knowledge base and re-run the evaluation.
+
+### Infrastructure and Security
+
+- **Security hardening:** Apply Microsoft security baselines, manage local administrator passwords with Windows LAPS, and separate administrator accounts using a tiered model.
+- **Hybrid identity:** Synchronize on-premises users to Microsoft Entra ID, then explore multi-factor authentication and Conditional Access.
+- **Resilience and recovery:** Add a second domain controller, enable the AD Recycle Bin, and test backup and restore with a documented recovery runbook.
+- **Monitoring:** Centralize security events with Windows Event Forwarding and flag account lockouts and privileged group changes.
+
 
 ## Documentation
 
