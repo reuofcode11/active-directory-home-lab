@@ -96,8 +96,6 @@ Write access was tested with `amartin`: a file was created and read in `IT_Share
 
 ## Future Improvements
 
-Planned next phases. None of these are implemented yet.
-
 ### AI-Powered IT Support Assistant
 
 Connect my RAG system to the lab's technical documentation to help technicians resolve support tickets.
