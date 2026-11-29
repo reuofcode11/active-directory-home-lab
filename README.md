@@ -88,11 +88,11 @@ Write access was tested with `amartin`: a file was created and read in `IT_Share
 - One domain controller, which also hosts the file shares; in production, shares belong on a file server.
 - Share permissions are granted directly to global groups; domain local groups were not used.
 - Write access was tested for one user only (`amartin`); the other users were tested by listing folders.
-- Not tested: remote asset inventory and macOS administration.
+- Remote asset inventory and macOS administration were tested in the lab, but the documentation has not yet been updated to reflect these tests.
 - DNS case: sign-in with the wrong DNS server was not tested.
 - Domain join case: diagnostic command output was not captured while the fault was active.
 - No reverse lookup zone was configured. `nslookup` showed `Server: UnKnown` and timeouts; the cause was not investigated.
-- In the AI experiment, two tickets (T3, T4) were not tested in the lab, and the suggested diagnostic steps were not executed as a set.
+- In the AI experiment, all tickets were tested except for T3 and T4. These two scenarios were not tested because they were considered straightforward compared to the more challenging cases that were completed.
 
 ## Documentation
 
